@@ -6,11 +6,11 @@ Mesmo assim, sigo tentando fazer as coisas do meu jeito: com verdade, com silên
 
 ## 🧠 O que eu faço
 
-Atualmente atuo como engenheiro de dados, com foco em automação, bots e monitoramento de oportunidades no universo cripto.  
+Atualmente atuo como engenheiro de dados, com foco em automação, bots e monitoramento de oportunidades no cyber universo.  
 Tenho interesse por:
 
-- Sistemas automatizados de airdrops e points farming;
-- Bots de arbitragem e copy trade;
+- Sistemas automatizados de fluxos de dados;
+- Bots de automação em Telegram;
 - Visualização de dados em Power BI;
 - Web3, Python, Flask, Web3.py, scraping e eficiência.
 
@@ -18,10 +18,10 @@ Valorizo soluções enxutas, orientadas a resultado e que respeitem meu limite e
 
 ## ⚙️ Meus valores (mesmo sem nome de soft skill)
 
-- Não gosto de exposição;
+- Não curto muita exposição;
 - Acredito em profundidade, não em quantidade de conexões;
 - Prefiro ser útil em silêncio a performar presença;
-- Estou aprendendo a cuidar de mim no meio disso tudo.
+- Estou aprendendo a cuidar de mim antes de cuidar do mundo.
 
 ## 🧭 Buscando...
 
