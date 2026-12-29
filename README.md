@@ -1,31 +1,31 @@
-## 🧍 Sobre mim
+## 🧍 About me
 
-Sempre fui mais técnico do que social. Gosto de construir, entender sistemas e resolver problemas. Não costumo escrever sobre mim — aliás, às vezes acho que nem sei cuidar de mim direito.
+I've always been more technical than social. I like building things, understanding systems, and solving problems. I don't usually write about myself. In fact, sometimes I think I don't even know how to take care of myself properly.
 
-Mesmo assim, sigo tentando fazer as coisas do meu jeito: com verdade, com silêncio e com o que posso oferecer.
+Still, I keep trying to do things my own way: with honesty, with silence, and with what I have to offer.
 
-## 🧠 O que eu faço
+## 🧠 What I do
 
-Atualmente atuo como engenheiro de dados, com foco em automação, bots e monitoramento de oportunidades no cyber universo.  
-Tenho interesse por:
+I currently work as a data engineer, focusing on automation, bots, and opportunity monitoring across the cyber universe.  
+I'm interested in:
 
-- Sistemas automatizados de fluxos de dados;
-- Bots de automação em Telegram;
-- Visualização de dados em Power BI;
-- Web3, Python, Flask, Web3.py, scraping e eficiência.
+- Automated data flow systems;
+- Telegram automation bots;
+- Data visualization with Power BI;
+- Web3, Python, Flask, Web3.py, scraping, and efficiency.
 
-Valorizo soluções enxutas, orientadas a resultado e que respeitem meu limite emocional.
+I value lean, results-oriented solutions that respect my emotional limits.
 
-## ⚙️ Meus valores (mesmo sem nome de soft skill)
+## ⚙️ My values (even without a soft skill label)
 
-- Não curto muita exposição;
-- Acredito em profundidade, não em quantidade de conexões;
-- Prefiro ser útil em silêncio a performar presença;
-- Estou aprendendo a cuidar de mim antes de cuidar do mundo.
+- I'm not big on exposure;
+- I believe in depth, not in the number of connections;
+- I'd rather be quietly useful than perform presence;
+- I'm learning to take care of myself before taking care of the world.
 
-## 🧭 Buscando...
+## 🧭 Looking for...
 
-Um jeito de existir no mundo digital que seja justo comigo.  
-Não quero desaparecer — mas também não quero me perder.
+A way of existing in the digital world that is fair to me.  
+I don't want to disappear, but I don't want to lose myself either.
 
-Se você se identifica, talvez a gente possa trocar algo real.
+If this resonates with you, maybe we can exchange something real.
